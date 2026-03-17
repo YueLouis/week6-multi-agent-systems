@@ -10,3 +10,7 @@ env/
 .DS_Store
 Thumbs.db
 .vscode/
+.cache/
+**/.cache/
+lab_11_2_autogen/lab11_2_summary_report.md
+lab_12_pentest/pentest_report_*.md
